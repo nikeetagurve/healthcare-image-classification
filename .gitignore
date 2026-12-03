@@ -229,3 +229,6 @@ data/raw/brain_tumor_dataset/*
 # Generated processed medical images (do not upload to GitHub)
 data/processed/*
 !data/processed/.gitkeep
+
+# Generated PyTorch model checkpoints
+models/*.pth
