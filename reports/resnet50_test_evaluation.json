@@ -1,0 +1,64 @@
+{
+    "model": "ResNet50 Transfer Learning",
+    "checkpoint_epoch": 4,
+    "test_samples": 441,
+    "accuracy": 0.927437641723356,
+    "macro_precision": 0.934936474589836,
+    "macro_recall": 0.9134009929464475,
+    "macro_f1_score": 0.9223985890652558,
+    "class_names": [
+        "Meningioma",
+        "Glioma",
+        "Pituitary"
+    ],
+    "confusion_matrix": [
+        [
+            93,
+            14,
+            5
+        ],
+        [
+            4,
+            203,
+            1
+        ],
+        [
+            1,
+            7,
+            113
+        ]
+    ],
+    "classification_report": {
+        "Meningioma": {
+            "precision": 0.9489795918367347,
+            "recall": 0.8303571428571429,
+            "f1-score": 0.8857142857142857,
+            "support": 112.0
+        },
+        "Glioma": {
+            "precision": 0.90625,
+            "recall": 0.9759615384615384,
+            "f1-score": 0.9398148148148148,
+            "support": 208.0
+        },
+        "Pituitary": {
+            "precision": 0.9495798319327731,
+            "recall": 0.9338842975206612,
+            "f1-score": 0.9416666666666667,
+            "support": 121.0
+        },
+        "accuracy": 0.927437641723356,
+        "macro avg": {
+            "precision": 0.934936474589836,
+            "recall": 0.9134009929464475,
+            "f1-score": 0.9223985890652558,
+            "support": 441.0
+        },
+        "weighted avg": {
+            "precision": 0.9289906438765982,
+            "recall": 0.927437641723356,
+            "f1-score": 0.9265831023767531,
+            "support": 441.0
+        }
+    }
+}
