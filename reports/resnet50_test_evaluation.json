@@ -60,5 +60,22 @@
             "f1-score": 0.9265831023767531,
             "support": 441.0
         }
+    },
+    "error_summary": {
+        "Meningioma": {
+            "true_positives": 93,
+            "false_positives": 5,
+            "false_negatives": 19
+        },
+        "Glioma": {
+            "true_positives": 203,
+            "false_positives": 21,
+            "false_negatives": 5
+        },
+        "Pituitary": {
+            "true_positives": 113,
+            "false_positives": 6,
+            "false_negatives": 8
+        }
     }
 }
