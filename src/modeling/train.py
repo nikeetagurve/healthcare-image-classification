@@ -14,6 +14,7 @@ from torch.utils.data import Dataset, DataLoader
 from torchvision import transforms
 
 from src.dataset import load_dataset
+from src.augmentation import get_train_transform, get_eval_transform
 from src.features import create_patient_splits
 from src.modeling.resnet50 import (
     create_resnet50,
@@ -33,14 +34,10 @@ RANDOM_SEED = 42
 class BrainTumorDataset(Dataset):
     """Load preprocessed MRI images and their labels."""
 
-    def __init__(self, image_paths, labels):
+    def __init__(self, image_paths, labels, transform=None):
         self.image_paths = image_paths
         self.labels = labels
-
-        self.transform = transforms.Normalize(
-            mean=[0.485, 0.456, 0.406],
-            std=[0.229, 0.224, 0.225],
-        )
+        self.transform = transform
 
     def __len__(self):
         return len(self.image_paths)
@@ -51,8 +48,9 @@ class BrainTumorDataset(Dataset):
         # Convert grayscale image to 3-channel RGB format.
         image = torch.from_numpy(image).unsqueeze(0).repeat(3, 1, 1)
 
-        # Apply ImageNet normalization.
-        image = self.transform(image)
+        # Apply split-specific transforms.
+        if self.transform is not None:
+            image = self.transform(image)
 
         label = torch.tensor(self.labels[index], dtype=torch.long)
 
@@ -91,9 +89,16 @@ def prepare_datasets(project_root):
                 f"{len(missing)} processed images missing in {split_name}."
             )
 
+        transform = (
+            get_train_transform()
+            if split_name == "train"
+            else get_eval_transform()
+        )
+
         datasets[split_name] = BrainTumorDataset(
             image_paths,
             data["labels"][indices],
+            transform=transform,
         )
 
     return datasets
