@@ -1,0 +1,3065 @@
+file,format,dimensions,width,height,dtype,label,class_name,constant,status
+1.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+10.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+100.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1000.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1001.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1002.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1003.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1004.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1005.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1006.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1007.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1008.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1009.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+101.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1010.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1011.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1012.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1013.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1014.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1015.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1016.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1017.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1018.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1019.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+102.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1020.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1021.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1022.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1023.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1024.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1025.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1026.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1027.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1028.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1029.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+103.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1030.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1031.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1032.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1033.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1034.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1035.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1036.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1037.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1038.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1039.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+104.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1040.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1041.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1042.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1043.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1044.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1045.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1046.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1047.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1048.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1049.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+105.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1050.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1051.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1052.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1053.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1054.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1055.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1056.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1057.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1058.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1059.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+106.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1060.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1061.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1062.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1063.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1064.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1065.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1066.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1067.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1068.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1069.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+107.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1070.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1071.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1072.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1073.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1074.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1075.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1076.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1077.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1078.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1079.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+108.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1080.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1081.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1082.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1083.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1084.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1085.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1086.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1087.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1088.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1089.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+109.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1090.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1091.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1092.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1093.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1094.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1095.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1096.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1097.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1098.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1099.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+11.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+110.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1100.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1101.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1102.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1103.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1104.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1105.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1106.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1107.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1108.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1109.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+111.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1110.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1111.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1112.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1113.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1114.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1115.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1116.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1117.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1118.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1119.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+112.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1120.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1121.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1122.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1123.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1124.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1125.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1126.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1127.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1128.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1129.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+113.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1130.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1131.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1132.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1133.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1134.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1135.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1136.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1137.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1138.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1139.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+114.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1140.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1141.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1142.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1143.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1144.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1145.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1146.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1147.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1148.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1149.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+115.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1150.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1151.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1152.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1153.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1154.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1155.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1156.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1157.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1158.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1159.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+116.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1160.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1161.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1162.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1163.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1164.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1165.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1166.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1167.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1168.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1169.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+117.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1170.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1171.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1172.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1173.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1174.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1175.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1176.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1177.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1178.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1179.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+118.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1180.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1181.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1182.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1183.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1184.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1185.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1186.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1187.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1188.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1189.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+119.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1190.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1191.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1192.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1193.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1194.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1195.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1196.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1197.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1198.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1199.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+12.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+120.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1200.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1201.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1202.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1203.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1204.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1205.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1206.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1207.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+1208.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1209.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+121.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1210.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1211.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1212.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1213.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1214.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1215.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1216.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1217.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1218.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1219.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+122.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1220.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1221.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1222.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1223.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1224.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1225.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1226.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1227.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1228.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1229.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+123.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1230.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1231.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1232.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1233.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1234.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1235.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1236.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1237.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1238.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1239.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+124.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1240.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1241.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1242.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1243.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1244.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1245.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1246.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1247.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1248.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1249.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+125.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1250.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1251.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1252.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1253.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1254.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1255.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1256.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1257.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1258.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1259.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+126.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1260.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1261.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1262.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1263.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1264.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1265.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1266.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1267.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1268.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1269.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+127.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1270.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1271.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1272.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1273.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1274.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1275.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1276.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1277.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1278.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1279.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+128.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1280.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1281.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1282.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1283.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1284.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1285.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1286.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1287.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1288.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1289.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+129.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1290.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1291.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1292.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1293.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1294.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1295.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1296.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1297.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1298.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1299.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+13.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+130.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1300.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1301.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1302.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1303.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1304.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1305.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1306.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1307.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1308.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1309.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+131.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1310.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1311.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1312.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1313.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1314.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1315.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1316.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1317.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1318.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1319.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+132.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1320.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1321.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1322.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1323.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1324.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1325.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1326.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1327.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1328.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1329.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+133.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1330.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1331.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1332.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1333.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1334.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1335.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1336.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1337.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1338.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1339.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+134.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1340.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1341.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1342.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1343.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1344.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1345.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1346.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1347.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1348.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1349.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+135.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1350.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1351.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1352.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1353.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1354.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1355.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1356.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1357.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1358.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1359.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+136.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1360.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1361.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1362.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1363.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1364.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1365.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1366.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1367.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1368.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1369.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+137.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1370.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1371.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1372.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1373.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1374.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1375.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1376.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1377.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1378.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1379.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+138.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1380.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1381.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1382.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1383.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1384.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1385.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1386.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1387.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1388.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1389.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+139.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1390.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1391.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1392.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1393.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1394.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1395.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1396.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1397.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1398.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1399.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+14.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+140.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1400.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1401.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1402.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1403.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1404.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1405.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1406.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1407.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1408.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1409.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+141.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1410.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1411.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1412.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1413.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1414.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1415.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1416.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1417.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1418.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1419.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+142.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1420.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1421.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1422.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1423.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1424.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1425.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1426.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1427.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1428.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1429.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+143.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1430.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1431.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1432.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1433.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1434.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1435.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1436.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1437.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1438.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1439.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+144.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1440.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1441.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1442.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1443.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1444.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1445.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1446.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1447.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1448.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1449.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+145.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1450.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1451.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1452.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1453.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1454.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1455.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1456.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1457.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1458.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1459.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+146.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1460.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1461.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1462.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1463.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1464.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1465.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1466.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1467.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1468.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1469.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+147.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1470.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1471.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1472.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1473.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1474.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1475.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1476.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1477.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1478.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1479.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+148.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1480.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1481.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1482.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1483.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1484.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1485.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1486.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1487.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1488.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1489.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+149.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1490.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1491.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1492.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1493.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1494.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1495.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1496.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1497.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1498.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1499.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+15.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+150.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1500.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1501.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1502.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1503.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1504.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1505.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1506.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1507.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1508.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1509.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+151.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1510.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1511.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1512.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1513.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1514.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1515.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1516.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1517.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1518.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1519.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+152.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1520.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1521.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1522.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1523.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1524.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1525.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1526.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1527.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1528.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1529.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+153.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1530.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1531.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1532.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1533.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1534.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1535.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1536.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1537.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1538.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1539.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+154.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1540.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1541.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1542.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1543.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1544.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1545.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1546.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1547.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1548.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1549.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+155.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1550.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1551.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1552.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1553.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1554.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1555.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1556.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1557.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1558.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1559.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+156.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1560.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1561.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1562.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1563.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1564.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1565.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1566.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1567.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1568.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1569.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+157.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1570.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1571.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1572.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1573.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1574.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1575.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1576.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1577.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1578.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1579.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+158.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1580.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1581.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1582.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1583.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1584.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1585.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1586.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1587.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1588.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1589.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+159.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1590.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1591.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1592.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1593.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1594.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1595.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1596.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1597.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1598.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1599.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+16.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+160.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1600.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1601.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1602.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1603.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1604.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1605.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1606.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1607.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1608.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1609.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+161.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1610.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1611.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1612.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1613.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1614.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1615.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1616.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1617.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1618.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1619.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+162.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1620.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1621.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1622.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1623.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1624.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1625.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1626.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1627.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1628.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1629.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+163.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1630.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1631.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1632.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1633.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1634.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1635.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1636.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1637.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1638.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1639.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+164.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1640.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1641.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1642.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1643.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1644.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1645.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1646.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1647.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1648.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1649.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+165.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1650.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1651.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1652.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1653.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1654.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1655.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1656.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1657.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1658.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1659.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+166.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1660.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1661.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1662.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1663.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1664.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1665.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1666.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1667.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1668.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1669.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+167.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1670.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1671.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1672.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1673.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1674.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1675.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1676.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1677.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1678.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1679.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+168.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1680.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1681.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1682.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1683.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1684.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1685.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1686.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1687.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1688.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1689.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+169.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1690.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1691.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1692.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1693.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1694.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1695.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1696.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1697.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1698.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1699.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+17.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+170.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1700.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1701.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1702.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1703.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1704.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1705.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1706.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1707.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1708.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1709.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+171.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1710.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1711.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1712.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1713.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1714.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1715.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1716.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1717.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1718.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1719.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+172.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1720.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1721.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1722.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1723.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1724.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1725.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1726.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1727.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1728.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1729.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+173.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1730.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1731.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1732.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1733.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1734.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1735.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1736.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1737.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1738.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1739.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+174.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1740.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1741.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1742.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1743.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1744.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1745.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1746.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1747.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1748.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1749.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+175.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1750.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1751.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1752.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1753.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1754.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1755.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1756.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1757.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1758.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1759.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+176.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1760.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1761.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1762.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1763.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1764.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1765.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1766.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1767.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1768.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1769.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+177.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1770.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1771.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1772.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1773.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1774.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1775.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1776.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1777.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1778.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1779.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+178.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1780.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1781.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1782.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1783.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1784.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1785.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1786.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1787.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1788.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1789.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+179.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1790.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1791.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1792.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1793.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1794.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1795.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1796.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1797.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1798.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1799.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+18.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+180.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1800.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1801.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1802.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1803.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1804.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1805.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1806.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1807.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1808.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1809.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+181.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1810.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1811.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1812.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1813.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1814.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1815.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1816.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1817.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1818.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1819.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+182.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1820.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1821.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1822.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1823.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1824.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1825.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1826.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1827.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1828.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1829.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+183.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1830.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1831.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1832.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1833.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1834.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1835.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1836.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1837.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1838.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1839.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+184.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1840.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+1841.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1842.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1843.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1844.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1845.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1846.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1847.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1848.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1849.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+185.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1850.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1851.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1852.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1853.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1854.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1855.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1856.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1857.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1858.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1859.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+186.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1860.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1861.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1862.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1863.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1864.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1865.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1866.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1867.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1868.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1869.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+187.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1870.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1871.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1872.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1873.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1874.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1875.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1876.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1877.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1878.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1879.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+188.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1880.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1881.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1882.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1883.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1884.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1885.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1886.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1887.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1888.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1889.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+189.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1890.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1891.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1892.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1893.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1894.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1895.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1896.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1897.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1898.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1899.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+19.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+190.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1900.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1901.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1902.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1903.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1904.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1905.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1906.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1907.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1908.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1909.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+191.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1910.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1911.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1912.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1913.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1914.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1915.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1916.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1917.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1918.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1919.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+192.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1920.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1921.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1922.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1923.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1924.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1925.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1926.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1927.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1928.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1929.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+193.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1930.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1931.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1932.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1933.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1934.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1935.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1936.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1937.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1938.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1939.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+194.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1940.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1941.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1942.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1943.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1944.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1945.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1946.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1947.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1948.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1949.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+195.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1950.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1951.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1952.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1953.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1954.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1955.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1956.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1957.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1958.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1959.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+196.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1960.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1961.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1962.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1963.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1964.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1965.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1966.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1967.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1968.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1969.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+197.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1970.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1971.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1972.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1973.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1974.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1975.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1976.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1977.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1978.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1979.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+198.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1980.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1981.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1982.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1983.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1984.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1985.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1986.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1987.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1988.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1989.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+199.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+1990.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1991.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1992.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1993.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1994.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1995.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1996.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1997.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1998.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+1999.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+20.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+200.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2000.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2001.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2002.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2003.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2004.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2005.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2006.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2007.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2008.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2009.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+201.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2010.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2011.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2012.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2013.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2014.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2015.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2016.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2017.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2018.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2019.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+202.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2020.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2021.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2022.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2023.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2024.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2025.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2026.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2027.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2028.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2029.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+203.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2030.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2031.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2032.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2033.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2034.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2035.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2036.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2037.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2038.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2039.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+204.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2040.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2041.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2042.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2043.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2044.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2045.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2046.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2047.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2048.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2049.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+205.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2050.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2051.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2052.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2053.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2054.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2055.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2056.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2057.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2058.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2059.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+206.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2060.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2061.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2062.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2063.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2064.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2065.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2066.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2067.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2068.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2069.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+207.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2070.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2071.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2072.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2073.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2074.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2075.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2076.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2077.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2078.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2079.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+208.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2080.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2081.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2082.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2083.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2084.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2085.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2086.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2087.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2088.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2089.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+209.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2090.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2091.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2092.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2093.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2094.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2095.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2096.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2097.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2098.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2099.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+21.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+210.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2100.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2101.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2102.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2103.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2104.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2105.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2106.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2107.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2108.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2109.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+211.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2110.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2111.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2112.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2113.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2114.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2115.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2116.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2117.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2118.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2119.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+212.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2120.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2121.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2122.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2123.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2124.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2125.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2126.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2127.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2128.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2129.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+213.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2130.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2131.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2132.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2133.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2134.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2135.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2136.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2137.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2138.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2139.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+214.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2140.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2141.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2142.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2143.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2144.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2145.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2146.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2147.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2148.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2149.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+215.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2150.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2151.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2152.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2153.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2154.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2155.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2156.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2157.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2158.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2159.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+216.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2160.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2161.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2162.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2163.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2164.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2165.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2166.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2167.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2168.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2169.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+217.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2170.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2171.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2172.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2173.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2174.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2175.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2176.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2177.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2178.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2179.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+218.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2180.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2181.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2182.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2183.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2184.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2185.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2186.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2187.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2188.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2189.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+219.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2190.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2191.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2192.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2193.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2194.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2195.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2196.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2197.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2198.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2199.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+22.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+220.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2200.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2201.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2202.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2203.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2204.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2205.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2206.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2207.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2208.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2209.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+221.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2210.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2211.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2212.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2213.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2214.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2215.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2216.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2217.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2218.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2219.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+222.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2220.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2221.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2222.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2223.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2224.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2225.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2226.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2227.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2228.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2229.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+223.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2230.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2231.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2232.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2233.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2234.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2235.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2236.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2237.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2238.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2239.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+224.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2240.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2241.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2242.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2243.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2244.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2245.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2246.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2247.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2248.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2249.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+225.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2250.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2251.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2252.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2253.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2254.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2255.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2256.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2257.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2258.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2259.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+226.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2260.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2261.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2262.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2263.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2264.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2265.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2266.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2267.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2268.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2269.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+227.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2270.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2271.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2272.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2273.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2274.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2275.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2276.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2277.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2278.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2279.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+228.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2280.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2281.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2282.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2283.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2284.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2285.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2286.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2287.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2288.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2289.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+229.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2290.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2291.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2292.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2293.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2294.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2295.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2296.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2297.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2298.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2299.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+23.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+230.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2300.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2301.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2302.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2303.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2304.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2305.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2306.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2307.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2308.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2309.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+231.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2310.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2311.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2312.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2313.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2314.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2315.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2316.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2317.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2318.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2319.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+232.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2320.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2321.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2322.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2323.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2324.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2325.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2326.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2327.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2328.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2329.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+233.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2330.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2331.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2332.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2333.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2334.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2335.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2336.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2337.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2338.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2339.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+234.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2340.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2341.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2342.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2343.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2344.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2345.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2346.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2347.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2348.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2349.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+235.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2350.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2351.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2352.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2353.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2354.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2355.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2356.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2357.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2358.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2359.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+236.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2360.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2361.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2362.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2363.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2364.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2365.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2366.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2367.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2368.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2369.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+237.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2370.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2371.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2372.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2373.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2374.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2375.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2376.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2377.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2378.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2379.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+238.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2380.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2381.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2382.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2383.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2384.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2385.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2386.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2387.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2388.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2389.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+239.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2390.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2391.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2392.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2393.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2394.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2395.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2396.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2397.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2398.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2399.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+24.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+240.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2400.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2401.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2402.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2403.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2404.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2405.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2406.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2407.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2408.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2409.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+241.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2410.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2411.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2412.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2413.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2414.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2415.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2416.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2417.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2418.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2419.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+242.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2420.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2421.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2422.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2423.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2424.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2425.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2426.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2427.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2428.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2429.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+243.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2430.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2431.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2432.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2433.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2434.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2435.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2436.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2437.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2438.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2439.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+244.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2440.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2441.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2442.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2443.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2444.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2445.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2446.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2447.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2448.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2449.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+245.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2450.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2451.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2452.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2453.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2454.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2455.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2456.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2457.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2458.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2459.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+246.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2460.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2461.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2462.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2463.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2464.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2465.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2466.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2467.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2468.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2469.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+247.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2470.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2471.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2472.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2473.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2474.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2475.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2476.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2477.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2478.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2479.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+248.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2480.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2481.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2482.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2483.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2484.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2485.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2486.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2487.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2488.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2489.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+249.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2490.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2491.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2492.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2493.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2494.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2495.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2496.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2497.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2498.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2499.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+25.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+250.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2500.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2501.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2502.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2503.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2504.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2505.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2506.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2507.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2508.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2509.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+251.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2510.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2511.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2512.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2513.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2514.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2515.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2516.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2517.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2518.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2519.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+252.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2520.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2521.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2522.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2523.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2524.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2525.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2526.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2527.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2528.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2529.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+253.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2530.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2531.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2532.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2533.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2534.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2535.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2536.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2537.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2538.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2539.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+254.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2540.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2541.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2542.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2543.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2544.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2545.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2546.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2547.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2548.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2549.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+255.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2550.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2551.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2552.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2553.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2554.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2555.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2556.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2557.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2558.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2559.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+256.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2560.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2561.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2562.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2563.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2564.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2565.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2566.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2567.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2568.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2569.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+257.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2570.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2571.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2572.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2573.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2574.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2575.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2576.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2577.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2578.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2579.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+258.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2580.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2581.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2582.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2583.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2584.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2585.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2586.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2587.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2588.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2589.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+259.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2590.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2591.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2592.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2593.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2594.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2595.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2596.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2597.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2598.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2599.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+26.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+260.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2600.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2601.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2602.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2603.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2604.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2605.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2606.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2607.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2608.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2609.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+261.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2610.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2611.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2612.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2613.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2614.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2615.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2616.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2617.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2618.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2619.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+262.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2620.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2621.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2622.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2623.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2624.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2625.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2626.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2627.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2628.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2629.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+263.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2630.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2631.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2632.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2633.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2634.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2635.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2636.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2637.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2638.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2639.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+264.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2640.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2641.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2642.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2643.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2644.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2645.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2646.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2647.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2648.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2649.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+265.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2650.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2651.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2652.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2653.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2654.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2655.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2656.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2657.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2658.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2659.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+266.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2660.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2661.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2662.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2663.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2664.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2665.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2666.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2667.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2668.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2669.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+267.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2670.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2671.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2672.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2673.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2674.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2675.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2676.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2677.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2678.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2679.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+268.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2680.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2681.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2682.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2683.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2684.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2685.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2686.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2687.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2688.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2689.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+269.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2690.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2691.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2692.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2693.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2694.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2695.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2696.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2697.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2698.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2699.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+27.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+270.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2700.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2701.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2702.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2703.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2704.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2705.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2706.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2707.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2708.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2709.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+271.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2710.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2711.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2712.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2713.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2714.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2715.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2716.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2717.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2718.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2719.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+272.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2720.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2721.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2722.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2723.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2724.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2725.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2726.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2727.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2728.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2729.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+273.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2730.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2731.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2732.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2733.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2734.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2735.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2736.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2737.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2738.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2739.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+274.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2740.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2741.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2742.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2743.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2744.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2745.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2746.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2747.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2748.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2749.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+275.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2750.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2751.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2752.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2753.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2754.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2755.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2756.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2757.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2758.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2759.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+276.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2760.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2761.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2762.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2763.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2764.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2765.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2766.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2767.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2768.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2769.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+277.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2770.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2771.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2772.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2773.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2774.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2775.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2776.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2777.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2778.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2779.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+278.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2780.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2781.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2782.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2783.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2784.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2785.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2786.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2787.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2788.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2789.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+279.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2790.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2791.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2792.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2793.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2794.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2795.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2796.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2797.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2798.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2799.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+28.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+280.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2800.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2801.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2802.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2803.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2804.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2805.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2806.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2807.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2808.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2809.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+281.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2810.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2811.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2812.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2813.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2814.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2815.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2816.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2817.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2818.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2819.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+282.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2820.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2821.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2822.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2823.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2824.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2825.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2826.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2827.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2828.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2829.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+283.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2830.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2831.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2832.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2833.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2834.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2835.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2836.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2837.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2838.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2839.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+284.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2840.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2841.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2842.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2843.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2844.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2845.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2846.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2847.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2848.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2849.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+285.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2850.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2851.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2852.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2853.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2854.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2855.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2856.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2857.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2858.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2859.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+286.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2860.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2861.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2862.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2863.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2864.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2865.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2866.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2867.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2868.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2869.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+287.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2870.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2871.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2872.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2873.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2874.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2875.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2876.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2877.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2878.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2879.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+288.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2880.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2881.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2882.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2883.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2884.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2885.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2886.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2887.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2888.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2889.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+289.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2890.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2891.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2892.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2893.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2894.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2895.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2896.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2897.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2898.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2899.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+29.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+290.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2900.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2901.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2902.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2903.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2904.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2905.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2906.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2907.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2908.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2909.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+291.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2910.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2911.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2912.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2913.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2914.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2915.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2916.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2917.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2918.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2919.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+292.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2920.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2921.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2922.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2923.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2924.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2925.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2926.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2927.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2928.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2929.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+293.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2930.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2931.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2932.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2933.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2934.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2935.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2936.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2937.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2938.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2939.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+294.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2940.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2941.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2942.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2943.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2944.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2945.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2946.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2947.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2948.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2949.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+295.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2950.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2951.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2952.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2953.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2954.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2955.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2956.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2957.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2958.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2959.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+296.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2960.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2961.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2962.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2963.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2964.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2965.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2966.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2967.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2968.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2969.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+297.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2970.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2971.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2972.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2973.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2974.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2975.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2976.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2977.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2978.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2979.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+298.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2980.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2981.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2982.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2983.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2984.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2985.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2986.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2987.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2988.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2989.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+299.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+2990.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2991.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2992.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2993.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2994.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2995.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2996.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2997.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2998.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+2999.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+30.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+300.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3000.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3001.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3002.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3003.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3004.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3005.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3006.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3007.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3008.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3009.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+301.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3010.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3011.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3012.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3013.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3014.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3015.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3016.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3017.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3018.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3019.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+302.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3020.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3021.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3022.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3023.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3024.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3025.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3026.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3027.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3028.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3029.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+303.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3030.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3031.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3032.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3033.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3034.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3035.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3036.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3037.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3038.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3039.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+304.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3040.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3041.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3042.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3043.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3044.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3045.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3046.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3047.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3048.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3049.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+305.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3050.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3051.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3052.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3053.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3054.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3055.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3056.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3057.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3058.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3059.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+306.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3060.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3061.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3062.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+3063.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+3064.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+307.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+308.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+309.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+31.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+310.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+311.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+312.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+313.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+314.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+315.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+316.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+317.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+318.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+319.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+32.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+320.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+321.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+322.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+323.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+324.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+325.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+326.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+327.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+328.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+329.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+33.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+330.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+331.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+332.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+333.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+334.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+335.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+336.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+337.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+338.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+339.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+34.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+340.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+341.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+342.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+343.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+344.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+345.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+346.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+347.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+348.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+349.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+35.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+350.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+351.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+352.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+353.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+354.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+355.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+356.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+357.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+358.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+359.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+36.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+360.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+361.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+362.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+363.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+364.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+365.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+366.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+367.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+368.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+369.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+37.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+370.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+371.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+372.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+373.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+374.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+375.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+376.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+377.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+378.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+379.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+38.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+380.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+381.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+382.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+383.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+384.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+385.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+386.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+387.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+388.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+389.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+39.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+390.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+391.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+392.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+393.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+394.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+395.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+396.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+397.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+398.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+399.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+4.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+40.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+400.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+401.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+402.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+403.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+404.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+405.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+406.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+407.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+408.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+409.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+41.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+410.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+411.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+412.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+413.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+414.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+415.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+416.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+417.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+418.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+419.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+42.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+420.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+421.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+422.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+423.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+424.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+425.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+426.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+427.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+428.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+429.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+43.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+430.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+431.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+432.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+433.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+434.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+435.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+436.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+437.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+438.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+439.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+44.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+440.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+441.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+442.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+443.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+444.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+445.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+446.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+447.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+448.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+449.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+45.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+450.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+451.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+452.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+453.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+454.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+455.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+456.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+457.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+458.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+459.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+46.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+460.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+461.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+462.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+463.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+464.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+465.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+466.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+467.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+468.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+469.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+47.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+470.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+471.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+472.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+473.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+474.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+475.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+476.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+477.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+478.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+479.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+48.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+480.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+481.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+482.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+483.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+484.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+485.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+486.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+487.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+488.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+489.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+49.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+490.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+491.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+492.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+493.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+494.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+495.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+496.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+497.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+498.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+499.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+5.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+50.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+500.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+501.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+502.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+503.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+504.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+505.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+506.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+507.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+508.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+509.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+51.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+510.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+511.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+512.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+513.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+514.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+515.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+516.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+517.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+518.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+519.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+52.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+520.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+521.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+522.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+523.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+524.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+525.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+526.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+527.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+528.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+529.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+53.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+530.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+531.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+532.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+533.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+534.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+535.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+536.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+537.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+538.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+539.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+54.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+540.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+541.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+542.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+543.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+544.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+545.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+546.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+547.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+548.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+549.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+55.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+550.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+551.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+552.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+553.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+554.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+555.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+556.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+557.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+558.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+559.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+56.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+560.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+561.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+562.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+563.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+564.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+565.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+566.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+567.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+568.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+569.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+57.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+570.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+571.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+572.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+573.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+574.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+575.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+576.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+577.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+578.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+579.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+58.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+580.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+581.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+582.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+583.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+584.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+585.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+586.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+587.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+588.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+589.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+59.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+590.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+591.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+592.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+593.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+594.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+595.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+596.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+597.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+598.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+599.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+6.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+60.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+600.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+601.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+602.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+603.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+604.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+605.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+606.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+607.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+608.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+609.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+61.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+610.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+611.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+612.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+613.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+614.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+615.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+616.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+617.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+618.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+619.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+62.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+620.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+621.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+622.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+623.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+624.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+625.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+626.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+627.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+628.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+629.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+63.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+630.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+631.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+632.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+633.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+634.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+635.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+636.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+637.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+638.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+639.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+64.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+640.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+641.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+642.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+643.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+644.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+645.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+646.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+647.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+648.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+649.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+65.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+650.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+651.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+652.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+653.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+654.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+655.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+656.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+657.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+658.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+659.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+66.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+660.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+661.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+662.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+663.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+664.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+665.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+666.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+667.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+668.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+669.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+67.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+670.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+671.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+672.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+673.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+674.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+675.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+676.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+677.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+678.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+679.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+68.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+680.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+681.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+682.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+683.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+684.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+685.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+686.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+687.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+688.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+689.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+69.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+690.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+691.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+692.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+693.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+694.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+695.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+696.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+697.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+698.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+699.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+7.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+70.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+700.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+701.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+702.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+703.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+704.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+705.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+706.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+707.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+708.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+709.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+71.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+710.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+711.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+712.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+713.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+714.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+715.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+716.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+717.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+718.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+719.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+72.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+720.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+721.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+722.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+723.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+724.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+725.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+726.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+727.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+728.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+729.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+73.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+730.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+731.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+732.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+733.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+734.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+735.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+736.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+737.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+738.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+739.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+74.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+740.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+741.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+742.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+743.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+744.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+745.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+746.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+747.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+748.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+749.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+75.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+750.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+751.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+752.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+753.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+754.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+755.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+756.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+757.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+758.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+759.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+76.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+760.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+761.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+762.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+763.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+764.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+765.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+766.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+767.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+768.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+769.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+77.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+770.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+771.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+772.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+773.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+774.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+775.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+776.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+777.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+778.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+779.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+78.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+780.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+781.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+782.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+783.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+784.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+785.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+786.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+787.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+788.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+789.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+79.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+790.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+791.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+792.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+793.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+794.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+795.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+796.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+797.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+798.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+799.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+8.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+80.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+800.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+801.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+802.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+803.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+804.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+805.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+806.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+807.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+808.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+809.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+81.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+810.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+811.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+812.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+813.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+814.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+815.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+816.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+817.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+818.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+819.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+82.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+820.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+821.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+822.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+823.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+824.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+825.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+826.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+827.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+828.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+829.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+83.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+830.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+831.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+832.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+833.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+834.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+835.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+836.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+837.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+838.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+839.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+84.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+840.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+841.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+842.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+843.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+844.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+845.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+846.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+847.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+848.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+849.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+85.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+850.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+851.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+852.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+853.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+854.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+855.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+856.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+857.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+858.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+859.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+86.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+860.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+861.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+862.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+863.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+864.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+865.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+866.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+867.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+868.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+869.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+87.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+870.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+871.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+872.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+873.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+874.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+875.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+876.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+877.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+878.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+879.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+88.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+880.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+881.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+882.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+883.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+884.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+885.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+886.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+887.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+888.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+889.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+89.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+890.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+891.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+892.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+893.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+894.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+895.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+896.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+897.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+898.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+899.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+9.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+90.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+900.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+901.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+902.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+903.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+904.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+905.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+906.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+907.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+908.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+909.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+91.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+910.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+911.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+912.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+913.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+914.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+915.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+916.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+917.mat,.mat,512x512,512,512,int16,2,Glioma,False,valid
+918.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+919.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+92.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+920.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+921.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+922.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+923.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+924.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+925.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+926.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+927.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+928.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+929.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+93.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+930.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+931.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+932.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+933.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+934.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+935.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+936.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+937.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+938.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+939.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+94.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+940.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+941.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+942.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+943.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+944.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+945.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+946.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+947.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+948.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+949.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+95.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+950.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+951.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+952.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+953.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+954.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+955.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+956.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+957.mat,.mat,256x256,256,256,int16,3,Pituitary Tumor,False,valid
+958.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+959.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+96.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+960.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+961.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+962.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+963.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+964.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+965.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+966.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+967.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+968.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+969.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+97.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+970.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+971.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+972.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+973.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+974.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+975.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+976.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+977.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+978.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+979.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+98.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+980.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+981.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+982.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+983.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+984.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+985.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+986.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+987.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+988.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+989.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+99.mat,.mat,512x512,512,512,int16,1,Meningioma,False,valid
+990.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+991.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+992.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+993.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+994.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+995.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+996.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+997.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+998.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
+999.mat,.mat,512x512,512,512,int16,3,Pituitary Tumor,False,valid
