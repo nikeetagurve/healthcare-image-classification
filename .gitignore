@@ -232,3 +232,4 @@ data/processed/*
 
 # Generated PyTorch model checkpoints
 models/*.pth
+mlruns/

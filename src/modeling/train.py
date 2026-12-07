@@ -10,12 +10,14 @@ from pathlib import Path
 import numpy as np
 import torch
 import torch.nn as nn
+import mlflow
 from torch.utils.data import Dataset, DataLoader
 from torchvision import transforms
 
 from src.dataset import load_dataset
 from src.augmentation import get_train_transform, get_eval_transform
 from src.imbalance import load_class_weights
+from src.tracking import configure_tracking
 from src.features import create_patient_splits
 from src.modeling.resnet50 import (
     create_resnet50,
@@ -195,62 +197,105 @@ def main():
     best_val_loss = float("inf")
     history = []
 
-    for epoch in range(EPOCHS):
-        train_loss, train_accuracy = run_epoch(
-            model, train_loader, criterion, device, optimizer
-        )
+    configure_tracking(project_root)
 
-        val_loss, val_accuracy = run_epoch(
-            model, validation_loader, criterion, device
-        )
+    with mlflow.start_run(run_name="resnet50-brain-tumor"):
 
-        record = {
-            "epoch": epoch + 1,
-            "train_loss": train_loss,
-            "train_accuracy": train_accuracy,
-            "validation_loss": val_loss,
-            "validation_accuracy": val_accuracy,
-        }
+        mlflow.log_params({
+            "architecture": "ResNet50",
+            "batch_size": BATCH_SIZE,
+            "epochs": EPOCHS,
+            "learning_rate": LEARNING_RATE,
+            "random_seed": RANDOM_SEED,
+            "optimizer": "Adam",
+            "loss_function": "Weighted CrossEntropyLoss",
+            "pretrained": True,
+            "freeze_backbone": True,
+            "class_weights": str(class_weights.detach().cpu().tolist()),
+            "device": str(device),
+        })
 
-        history.append(record)
+        for epoch in range(EPOCHS):
+            train_loss, train_accuracy = run_epoch(
+                model, train_loader, criterion, device, optimizer
+            )
 
-        print(
-            f"Epoch [{epoch + 1}/{EPOCHS}] "
-            f"Train Loss: {train_loss:.4f} "
-            f"Train Acc: {train_accuracy:.4f} "
-            f"Val Loss: {val_loss:.4f} "
-            f"Val Acc: {val_accuracy:.4f}"
-        )
+            val_loss, val_accuracy = run_epoch(
+                model, validation_loader, criterion, device
+            )
 
-        if val_loss < best_val_loss:
-            best_val_loss = val_loss
-
-            checkpoint = {
-                "architecture": "ResNet50",
-                "model_state_dict": model.state_dict(),
-                "num_classes": NUM_CLASSES,
-                "class_names": CLASS_NAMES,
-                "input_size": INPUT_SIZE,
-                "pretrained": "ImageNet",
-                "freeze_backbone": True,
-                "class_weights": class_weights.detach().cpu().tolist(),
+            record = {
                 "epoch": epoch + 1,
+                "train_loss": train_loss,
+                "train_accuracy": train_accuracy,
                 "validation_loss": val_loss,
                 "validation_accuracy": val_accuracy,
+                "learning_rate": optimizer.param_groups[0]["lr"],
             }
 
-            torch.save(checkpoint, model_dir / "resnet50_best.pth")
-            print("Best checkpoint saved.")
+            history.append(record)
 
-    reports_dir = project_root / "reports"
-    reports_dir.mkdir(exist_ok=True)
+            mlflow.log_metrics(
+                {
+                    "train_loss": train_loss,
+                    "train_accuracy": train_accuracy,
+                    "validation_loss": val_loss,
+                    "validation_accuracy": val_accuracy,
+                    "learning_rate": optimizer.param_groups[0]["lr"],
+                },
+                step=epoch + 1,
+            )
 
-    with open(
-        reports_dir / "resnet50_training_history.json",
-        "w",
-        encoding="utf-8",
-    ) as file:
-        json.dump(history, file, indent=4)
+            print(
+                f"Epoch [{epoch + 1}/{EPOCHS}] "
+                f"Train Loss: {train_loss:.4f} "
+                f"Train Acc: {train_accuracy:.4f} "
+                f"Val Loss: {val_loss:.4f} "
+                f"Val Acc: {val_accuracy:.4f}"
+            )
+
+            if val_loss < best_val_loss:
+                best_val_loss = val_loss
+
+                checkpoint = {
+                    "architecture": "ResNet50",
+                    "model_state_dict": model.state_dict(),
+                    "num_classes": NUM_CLASSES,
+                    "class_names": CLASS_NAMES,
+                    "input_size": INPUT_SIZE,
+                    "pretrained": "ImageNet",
+                    "freeze_backbone": True,
+                    "class_weights": class_weights.detach().cpu().tolist(),
+                    "epoch": epoch + 1,
+                    "validation_loss": val_loss,
+                    "validation_accuracy": val_accuracy,
+                "learning_rate": optimizer.param_groups[0]["lr"],
+                }
+
+                torch.save(checkpoint, model_dir / "resnet50_best.pth")
+                print("Best checkpoint saved.")
+
+        reports_dir = project_root / "reports"
+        reports_dir.mkdir(exist_ok=True)
+
+        with open(
+            reports_dir / "resnet50_training_history.json",
+            "w",
+            encoding="utf-8",
+        ) as file:
+            json.dump(history, file, indent=4)
+
+
+        mlflow.log_artifact(
+            str(reports_dir / "resnet50_training_history.json")
+        )
+
+        best_checkpoint = model_dir / "resnet50_best.pth"
+        if best_checkpoint.exists():
+            mlflow.log_artifact(str(best_checkpoint))
+
+        print("MLflow run ID:", mlflow.active_run().info.run_id)
+        print("MLflow tracking URI:", mlflow.get_tracking_uri())
 
     print("\nTraining completed.")
     print("Best validation loss:", round(best_val_loss, 4))
