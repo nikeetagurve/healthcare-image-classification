@@ -15,6 +15,7 @@ from torchvision import transforms
 
 from src.dataset import load_dataset
 from src.augmentation import get_train_transform, get_eval_transform
+from src.imbalance import load_class_weights
 from src.features import create_patient_splits
 from src.modeling.resnet50 import (
     create_resnet50,
@@ -174,7 +175,14 @@ def main():
         freeze_backbone=True,
     ).to(device)
 
-    criterion = nn.CrossEntropyLoss()
+    class_weights = load_class_weights(
+        project_root / "reports" / "train_class_weights.json",
+        CLASS_NAMES,
+        device,
+    )
+    criterion = nn.CrossEntropyLoss(weight=class_weights)
+
+    print("Class weights:", class_weights.detach().cpu().tolist())
 
     optimizer = torch.optim.Adam(
         filter(lambda p: p.requires_grad, model.parameters()),
@@ -225,6 +233,7 @@ def main():
                 "input_size": INPUT_SIZE,
                 "pretrained": "ImageNet",
                 "freeze_backbone": True,
+                "class_weights": class_weights.detach().cpu().tolist(),
                 "epoch": epoch + 1,
                 "validation_loss": val_loss,
                 "validation_accuracy": val_accuracy,
