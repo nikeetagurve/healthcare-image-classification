@@ -1,0 +1,4 @@
+split,image_count,patient_count,meningioma,glioma,pituitary
+train,2124,163,496,982,646
+validation,499,35,100,236,163
+test,441,35,112,208,121

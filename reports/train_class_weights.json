@@ -1,0 +1,10 @@
+{
+  "method": "inverse_frequency",
+  "formula": "N / (number_of_classes * class_count)",
+  "calculated_from": "training split only",
+  "weights": {
+    "Meningioma": 1.427419,
+    "Glioma": 0.720978,
+    "Pituitary": 1.095975
+  }
+}
