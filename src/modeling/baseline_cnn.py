@@ -1,5 +1,5 @@
 
-"""Baseline CNN for brain tumor MRI classification."""
+"""Baseline CNN with early stopping and learning-rate scheduling."""
 
 import json
 from pathlib import Path
@@ -18,12 +18,18 @@ from src.modeling.resnet50 import NUM_CLASSES, CLASS_NAMES
 from src.imbalance import load_class_weights
 
 
-EPOCHS = 5
+# Training configuration
+EPOCHS = 20
 LEARNING_RATE = 0.001
+EARLY_STOPPING_PATIENCE = 5
+SCHEDULER_PATIENCE = 2
+SCHEDULER_FACTOR = 0.5
+MIN_LR = 0.000001
+MIN_DELTA = 0.0001
 
 
 class BaselineCNN(nn.Module):
-    """Simple CNN for three-class MRI classification."""
+    """Simple CNN for brain tumor classification."""
 
     def __init__(self, num_classes=NUM_CLASSES):
         super().__init__()
@@ -56,8 +62,26 @@ class BaselineCNN(nn.Module):
         )
 
     def forward(self, x):
-        x = self.features(x)
-        return self.classifier(x)
+        return self.classifier(self.features(x))
+
+
+class EarlyStopping:
+    """Stop training when validation loss stops improving."""
+
+    def __init__(self, patience=5, min_delta=0.0001):
+        self.patience = patience
+        self.min_delta = min_delta
+        self.best_loss = float("inf")
+        self.counter = 0
+
+    def step(self, val_loss):
+        if val_loss < self.best_loss - self.min_delta:
+            self.best_loss = val_loss
+            self.counter = 0
+        else:
+            self.counter += 1
+
+        return self.counter >= self.patience
 
 
 def main():
@@ -102,6 +126,22 @@ def main():
         lr=LEARNING_RATE,
     )
 
+    # Reduce learning rate when validation loss plateaus.
+    scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
+        optimizer,
+        mode="min",
+        factor=SCHEDULER_FACTOR,
+        patience=SCHEDULER_PATIENCE,
+        threshold=MIN_DELTA,
+        threshold_mode="abs",
+        min_lr=MIN_LR,
+    )
+
+    early_stopping = EarlyStopping(
+        patience=EARLY_STOPPING_PATIENCE,
+        min_delta=MIN_DELTA,
+    )
+
     model_dir = project_root / "models"
     model_dir.mkdir(exist_ok=True)
 
@@ -109,9 +149,13 @@ def main():
     reports_dir.mkdir(exist_ok=True)
 
     best_val_loss = float("inf")
+    best_epoch = None
     history = []
+    stopped_early = False
 
     for epoch in range(EPOCHS):
+
+        current_lr = optimizer.param_groups[0]["lr"]
 
         train_loss, train_accuracy = run_epoch(
             model, train_loader, criterion,
@@ -122,13 +166,21 @@ def main():
             model, validation_loader, criterion, device
         )
 
+        if not torch.isfinite(torch.tensor(val_loss)):
+            raise RuntimeError("Non-finite validation loss detected.")
+
+        scheduler.step(val_loss)
+
+        updated_lr = optimizer.param_groups[0]["lr"]
+
         history.append({
             "epoch": epoch + 1,
             "train_loss": train_loss,
             "train_accuracy": train_accuracy,
             "validation_loss": val_loss,
             "validation_accuracy": val_accuracy,
-            "learning_rate": optimizer.param_groups[0]["lr"],
+            "learning_rate": current_lr,
+            "next_learning_rate": updated_lr,
         })
 
         print(
@@ -136,23 +188,37 @@ def main():
             f"Train Loss: {train_loss:.4f} | "
             f"Train Acc: {train_accuracy:.4f} | "
             f"Val Loss: {val_loss:.4f} | "
-            f"Val Acc: {val_accuracy:.4f}"
+            f"Val Acc: {val_accuracy:.4f} | "
+            f"LR: {current_lr:.8f}"
         )
+
+        if updated_lr < current_lr:
+            print(
+                f"Learning rate reduced from "
+                f"{current_lr:.8f} to {updated_lr:.8f}"
+            )
 
         if val_loss < best_val_loss:
             best_val_loss = val_loss
+            best_epoch = epoch + 1
 
             torch.save({
                 "architecture": "BaselineCNN",
                 "model_state_dict": model.state_dict(),
                 "num_classes": NUM_CLASSES,
                 "class_names": CLASS_NAMES,
-                "epoch": epoch + 1,
+                "epoch": best_epoch,
                 "validation_loss": val_loss,
                 "validation_accuracy": val_accuracy,
+                "learning_rate": current_lr,
             }, model_dir / "baseline_cnn_best.pth")
 
             print("Best baseline checkpoint saved.")
+
+        if early_stopping.step(val_loss):
+            stopped_early = True
+            print(f"Early stopping triggered at epoch {epoch + 1}.")
+            break
 
     with open(
         reports_dir / "baseline_cnn_training_history.json",
@@ -161,10 +227,35 @@ def main():
     ) as file:
         json.dump(history, file, indent=4)
 
-    print("Baseline CNN training completed.")
+    summary = {
+        "architecture": "BaselineCNN",
+        "maximum_epochs": EPOCHS,
+        "epochs_completed": len(history),
+        "best_epoch": best_epoch,
+        "best_validation_loss": best_val_loss,
+        "initial_learning_rate": LEARNING_RATE,
+        "final_learning_rate": optimizer.param_groups[0]["lr"],
+        "early_stopping_patience": EARLY_STOPPING_PATIENCE,
+        "scheduler_patience": SCHEDULER_PATIENCE,
+        "scheduler_factor": SCHEDULER_FACTOR,
+        "minimum_learning_rate": MIN_LR,
+        "minimum_improvement": MIN_DELTA,
+        "stopped_early": stopped_early,
+    }
+
+    with open(
+        reports_dir / "baseline_cnn_optimization_summary.json",
+        "w",
+        encoding="utf-8",
+    ) as file:
+        json.dump(summary, file, indent=4)
+
+    print("\nTraining completed.")
+    print("Best epoch:", best_epoch)
     print("Best validation loss:", best_val_loss)
+    print("Epochs completed:", len(history))
+    print("Early stopping triggered:", stopped_early)
 
 
 if __name__ == "__main__":
     main()
-  
