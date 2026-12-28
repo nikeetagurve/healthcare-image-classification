@@ -7,6 +7,7 @@ import torch.nn.functional as F
 
 from PIL import Image, UnidentifiedImageError
 from fastapi import FastAPI, UploadFile, File, HTTPException
+from fastapi.middleware.cors import CORSMiddleware
 
 from src.modeling.resnet50 import create_resnet50, CLASS_NAMES, INPUT_SIZE
 from src.features import preprocess_image
@@ -22,6 +23,18 @@ app = FastAPI(
     description="ResNet50-based MRI image classification API",
     version="1.0.0"
 )
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://127.0.0.1:5500",
+        "http://localhost:5500",
+    ],
+    allow_credentials=False,
+    allow_methods=["GET", "POST"],
+    allow_headers=["*"],
+)
+
 
 model = None
 model_status = "Trained checkpoint not found"
@@ -102,7 +115,7 @@ def health():
     }
 
 
-@app.post("/predict")
+@app.post("/predict-basic")
 async def predict(file: UploadFile = File(...)):
 
     if model is None:
@@ -169,3 +182,38 @@ async def predict(file: UploadFile = File(...)):
 
     finally:
         await file.close()
+
+# NEUROSCAN_GRADCAM_ENDPOINT
+
+from src.modeling.predict import BrainTumorPredictor
+
+_gradcam_predictor = None
+
+
+@app.post("/predict")
+async def predict_with_gradcam(file: UploadFile = File(...)):
+    global _gradcam_predictor
+
+    try:
+        image_bytes = await file.read()
+
+        if not image_bytes:
+            raise ValueError("Empty image file")
+
+        if _gradcam_predictor is None:
+            _gradcam_predictor = BrainTumorPredictor()
+
+        result = _gradcam_predictor.predict(image_bytes)
+
+        result["filename"] = file.filename
+        result["predicted_class"] = result.get("prediction")
+        result["predicted_class_index"] = result.get("predicted_class_index")
+
+
+        return result
+
+    except Exception as exc:
+        raise HTTPException(
+            status_code=500,
+            detail=f"Prediction failed: {str(exc)}"
+        )
