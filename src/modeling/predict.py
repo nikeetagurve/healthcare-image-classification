@@ -31,7 +31,7 @@ CHECKPOINT_PATH = ROOT / "models" / "resnet50_best.pth"
 class BrainTumorPredictor:
     """Load ResNet50 once and generate predictions with Grad-CAM."""
 
-    def __init__(self, checkpoint_path=CHECKPOINT_PATH):
+    def __init__(self, checkpoint_path=CHECKPOINT_PATH, model=None):
         self.device = torch.device(
             "cuda" if torch.cuda.is_available() else "cpu"
         )
@@ -43,20 +43,24 @@ class BrainTumorPredictor:
                 f"Checkpoint not found: {checkpoint_path}"
             )
 
-        checkpoint = torch.load(
-            checkpoint_path,
-            map_location=self.device,
-            weights_only=False,
-        )
+        if model is None:
+            checkpoint = torch.load(
+                checkpoint_path,
+                map_location=self.device,
+                weights_only=False,
+            )
 
-        self.model = create_resnet50(
-            num_classes=NUM_CLASSES,
-            pretrained=False,
-            freeze_backbone=False,
-        )
+            self.model = create_resnet50(
+                num_classes=NUM_CLASSES,
+                pretrained=False,
+                freeze_backbone=False,
+            )
 
-        self.model.load_state_dict(checkpoint["model_state_dict"])
-        self.model.to(self.device)
+            self.model.load_state_dict(checkpoint["model_state_dict"])
+            self.model.to(self.device)
+        else:
+            self.model = model
+            self.model.to(self.device)
         self.model.eval()
 
         self.transform = get_eval_transform()

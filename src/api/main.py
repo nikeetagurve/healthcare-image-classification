@@ -201,7 +201,7 @@ async def predict_with_gradcam(file: UploadFile = File(...)):
             raise ValueError("Empty image file")
 
         if _gradcam_predictor is None:
-            _gradcam_predictor = BrainTumorPredictor()
+            _gradcam_predictor = BrainTumorPredictor(model=model)
 
         result = _gradcam_predictor.predict(image_bytes)
 
