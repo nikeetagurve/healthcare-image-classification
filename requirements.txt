@@ -19,3 +19,4 @@ httpx
 contourpy==1.3.2
 torch==2.6.0+cpu
 torchvision==0.21.0+cpu
+streamlit
