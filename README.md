@@ -26,6 +26,12 @@ A deep learning project for classifying brain tumor MRI images into three catego
 - [Limitations](#limitations)
 - [Dataset Attribution](#dataset-attribution)
 
+## Live Demo — NeuroScan AI
+
+**[Open the NeuroScan AI dashboard](https://neuroscan-ai10.streamlit.app)**
+
+The Streamlit dashboard provides MRI image upload, tumor-class predictions for Meningioma, Glioma and Pituitary, and Grad-CAM visualizations. It is intended for research and educational use only, not clinical diagnosis. The dataset does not include a healthy class, so the model cannot determine whether an image is tumor-free.
+
 ## Problem Statement
 
 Brain tumor classification from MRI images is an image-classification problem in which a model learns to distinguish between different tumor categories.
