@@ -96,7 +96,7 @@ def prepare_image(image):
     return tensor.unsqueeze(0).to(DEVICE)
 
 
-@app.get("/")
+@app.get("/api")
 def home():
     return {
         "message": "Brain Tumor Classification API",
@@ -201,7 +201,7 @@ async def predict_with_gradcam(file: UploadFile = File(...)):
             raise ValueError("Empty image file")
 
         if _gradcam_predictor is None:
-            _gradcam_predictor = BrainTumorPredictor()
+            _gradcam_predictor = BrainTumorPredictor(model=model)
 
         result = _gradcam_predictor.predict(image_bytes)
 
@@ -217,3 +217,20 @@ async def predict_with_gradcam(file: UploadFile = File(...)):
             status_code=500,
             detail=f"Prediction failed: {str(exc)}"
         )
+
+
+# NEUROSCAN_FRONTEND_SERVING
+from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
+
+FRONTEND_DIR = PROJECT_ROOT / "frontend"
+
+@app.get("/", include_in_schema=False)
+def serve_frontend():
+    return FileResponse(FRONTEND_DIR / "index.html")
+
+app.mount(
+    "/",
+    StaticFiles(directory=str(FRONTEND_DIR), html=True),
+    name="frontend"
+)
