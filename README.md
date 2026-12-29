@@ -14,6 +14,9 @@ A deep learning project for classifying brain tumor MRI images into three catego
 
 ### MRI Upload & Analysis Interface
 <img width="1439" height="813" alt="Screenshot 2026-12-29 at 1 24 09 PM" src="https://github.com/user-attachments/assets/efca99da-ded7-4c81-b095-5984bb656886" />
+<img width="1391" height="723" alt="Screenshot 2026-12-29 at 1 50 15 PM" src="https://github.com/user-attachments/assets/4c3e3fa0-48f8-4d64-8312-4c68e7a82722" />
+<img width="1397" height="721" alt="Screenshot 2026-12-29 at 1 50 06 PM" src="https://github.com/user-attachments/assets/7eb499e6-2005-4f6c-a1a9-b5e3392ee47d" />
+<img width="1397" height="674" alt="Screenshot 2026-12-29 at 1 49 55 PM" src="https://github.com/user-attachments/assets/027ba3dc-3cb0-4e9f-9acb-d79648c29402" />
 
 
 ## Table of Contents
