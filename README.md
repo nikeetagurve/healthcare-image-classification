@@ -4,6 +4,27 @@ A deep learning project for classifying brain tumor MRI images into three catego
 
 > **Research and educational project only.** This model is not intended for clinical diagnosis or medical decision-making.
 
+## 🚀 Live Dashboard — NeuroScan AI
+
+🔗 **[Click Here to Open NeuroScan AI](https://neuroscan-ai10.streamlit.app)**
+
+Explore the live AI-powered brain tumor classification dashboard.
+
+### ✨ Features
+- Upload Brain MRI images.
+- AI-powered tumor classification using ResNet50.
+- Classification into Glioma, Meningioma, and Pituitary tumors.
+- Confidence score and class-wise probability visualization.
+- Grad-CAM heatmaps for explainable AI predictions.
+- Downloadable prediction reports.
+- Interactive Streamlit interface.
+
+**Tech Stack:** Python, PyTorch, ResNet50, Streamlit, OpenCV, Grad-CAM.
+
+> **Disclaimer:** This application is developed for academic and research purposes only. It is not intended for clinical diagnosis or medical decision-making.
+
+---
+
 ## Application Screenshots
 <img width="1453" height="831" alt="Screenshot 2026-12-29 at 1 23 46 PM" src="https://github.com/user-attachments/assets/2ead0f9a-b5e4-471f-a58a-dbf13dc85a81" />
 
