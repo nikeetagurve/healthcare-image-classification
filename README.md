@@ -4,6 +4,18 @@ A deep learning project for classifying brain tumor MRI images into three catego
 
 > **Research and educational project only.** This model is not intended for clinical diagnosis or medical decision-making.
 
+## Application Screenshots
+<img width="1453" height="831" alt="Screenshot 2026-12-29 at 1 23 46 PM" src="https://github.com/user-attachments/assets/2ead0f9a-b5e4-471f-a58a-dbf13dc85a81" />
+
+
+### Dashboard Overview
+<img width="1450" height="822" alt="Screenshot 2026-12-29 at 1 23 55 PM" src="https://github.com/user-attachments/assets/692fc790-7d70-4655-bf5c-8320eb928c37" />
+
+
+### MRI Upload & Analysis Interface
+<img width="1439" height="813" alt="Screenshot 2026-12-29 at 1 24 09 PM" src="https://github.com/user-attachments/assets/efca99da-ded7-4c81-b095-5984bb656886" />
+
+
 ## Table of Contents
 
 - [Problem Statement](#problem-statement)
